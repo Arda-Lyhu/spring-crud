@@ -43,7 +43,7 @@ public class CourseMapper {
         }
 //        course.setCode(request.code());
         if (request.code() != null) {
-            course.setCode(request.code());      // keep the old code if none is sent
+            course.setCode(request.code());
         }
         if(request.credits() != null ){
             course.setCredits(request.credits());
