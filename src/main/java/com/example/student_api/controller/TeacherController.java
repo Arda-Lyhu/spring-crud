@@ -46,6 +46,8 @@ public class TeacherController {
     @PatchMapping("/{id}")
     public ResponseEntity<ApiResponse<TeacherResponse>> updateTeacher(@PathVariable long id, @Valid @RequestBody TeacherPatchRequest request ){
         var teacher = teacherService.update(id, request);
+
+
         return ResponseUtil.ok("Update Successfully", teacher);
     }
 
